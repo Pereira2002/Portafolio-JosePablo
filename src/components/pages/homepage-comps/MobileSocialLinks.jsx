@@ -23,7 +23,7 @@ const MobileSocialLinks = () => {
                     <FaGithub size={20} /> GitHub 
                 </>
             ),
-            href: 'https://github.com/Pereira7382'
+            href: 'https://github.com'
         },
         {
             id: 3,
