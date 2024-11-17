@@ -13,7 +13,7 @@ const MobileSocialLinks = () => {
                     <FaLinkedin size={20} /> LinkedIn
                 </>
             ),
-            href: 'https://www.linkedin.com/',
+            href: 'https://www.linkedin.com/in/jos%C3%A9-pablo-pereira-altamirano-633516258?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app',
             style: 'rounded-tr-md'
         },
         {
@@ -23,7 +23,7 @@ const MobileSocialLinks = () => {
                     <FaGithub size={20} /> GitHub 
                 </>
             ),
-            href: 'https://github.com/'
+            href: 'https://github.com/Pereira7382'
         },
         {
             id: 3,
@@ -32,7 +32,7 @@ const MobileSocialLinks = () => {
                     <HiOutlineMail size={20} /> Mail
                 </>
             ),
-            href: 'mailto:@gmail.com'
+            href: 'mailto:josepablopereira2002@gmail.com'
         },
         {
             id: 4,
@@ -41,7 +41,7 @@ const MobileSocialLinks = () => {
                     <BsFillPersonLinesFill size={20} /> Resume 
                 </>
             ),
-            href: '/FullStack.pdf',
+            href: '/pablo.pdf',
             style: 'rounded-br-md',
             download: true
         }

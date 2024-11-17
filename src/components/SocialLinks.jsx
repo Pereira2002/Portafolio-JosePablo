@@ -13,7 +13,7 @@ const SocialLinks = () => {
                 LinkedIn <FaLinkedin size={30} />
                 </>
             ),
-            href: 'https://www.linkedin.com/in/jos%C3%A9-pablo-pereira-altamirano-633516258/',
+            href: 'https://www.linkedin.com/in/jos%C3%A9-pablo-pereira-altamirano-633516258?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app',
             style: 'rounded-tr-md'
         },
         
@@ -21,7 +21,7 @@ const SocialLinks = () => {
             id: 2,
             child: (
                 <>
-                Mail <HiOutlineMail size={30} />
+                Email <HiOutlineMail size={30} />
                 </>
             ),
             href: 'mailto:josepablopereira2002@gmail.com'
