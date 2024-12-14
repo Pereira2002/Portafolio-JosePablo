@@ -41,7 +41,7 @@ const MobileSocialLinks = () => {
                     <BsFillPersonLinesFill size={20} /> Resume 
                 </>
             ),
-            href: '/pablo.pdf',
+            href: '/Pablo Pereira-cv.pdf',
             style: 'rounded-br-md',
             download: true
         }
