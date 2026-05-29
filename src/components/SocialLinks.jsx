@@ -13,7 +13,7 @@ const SocialLinks = () => {
                 LinkedIn <FaLinkedin size={30} />
                 </>
             ),
-            href: 'https://www.linkedin.com/in/jos%C3%A9-pablo-pereira-altamirano-633516258/',
+            href: 'https://www.linkedin.com/in/josé-pablo-pereira-altamirano-633516258/',
             style: 'rounded-tr-md'
         },
         {
