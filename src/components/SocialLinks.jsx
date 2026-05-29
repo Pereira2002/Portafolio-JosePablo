@@ -13,12 +13,21 @@ const SocialLinks = () => {
                 LinkedIn <FaLinkedin size={30} />
                 </>
             ),
-            href: 'https://www.linkedin.com/in/jos%C3%A9-pablo-pereira-altamirano-633516258?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app',
+            href: 'https://www.linkedin.com/in/jose-pablo-pereira-altamirano-633516258',
             style: 'rounded-tr-md'
+        },
+        {
+            id: 2,
+            child: (
+                <>
+                GitHub <FaGithub size={30} />
+                </>
+            ),
+            href: 'https://github.com/Pereira2002'
         },
         
         {
-            id: 2,
+            id: 3,
             child: (
                 <>
                 Email <HiOutlineMail size={30} />
@@ -27,13 +36,13 @@ const SocialLinks = () => {
             href: 'mailto:josepablopereira2002@gmail.com'
         },
         {
-            id: 3,
+            id: 4,
             child: (
                 <>
                 Resume <BsFillPersonLinesFill size={30} />
                 </>
             ),
-            href: '/josepablopereiraCvC.pdf',
+            href: '/Jose_Pablo_Pereira_Altamirano_CV.pdf',
             style: 'rounded-br-md',
             download: true
         }

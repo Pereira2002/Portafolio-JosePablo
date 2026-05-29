@@ -15,18 +15,22 @@ const Navbar = () => {
         },
         {
             id: 3,
-            link: "Skills"
+            link: "Experiencia"
         },
         {
             id: 4,
-            link: 'Tecnologias'
+            link: "Skills"
         },
         {
             id: 5,
-            link: "Educacion"
+            link: 'Tecnologias'
         },
         {
             id: 6,
+            link: "Educacion"
+        },
+        {
+            id: 7,
             link: "Contacto"
         }
     ]
@@ -54,7 +58,7 @@ const Navbar = () => {
             <div className='flex flex-row gap-4 items-center'>
                 <h1 className='text-[1.1rem] lg:text-[1.3rem] hover:text-primary-color hover:scale-125 duration-500'>
                     <i className='bx bx-code-curly mr-2 text-base'></i>
-                    José Pereira A
+                    Jose Pablo Pereira
                 </h1>
             </div>
 

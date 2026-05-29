@@ -5,21 +5,21 @@ const GeneralFooter = () => {
         <footer className='relative mt-auto flex flex-col items-center text-gray-300 mb-6 gap-2 md:flex-row md:justify-evenly'>
             
             <div className='flex gap-x-4 md:order-last'>
-                <a className='text-4xl hover:text-primary-color hover:animate-bounce' target='_blank' href="https://github.com/">
+                <a className='text-4xl hover:text-primary-color hover:animate-bounce' target='_blank' rel='noreferrer' href="https://github.com/Pereira2002">
                     <i className='bx bxl-github' ></i>
                 </a>
 
-                <a className='text-4xl hover:text-primary-color hover:animate-bounce' target='_blank' href="https://www.linkedin.com/in/jos%C3%A9-pablo-pereira-altamirano-633516258?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
+                <a className='text-4xl hover:text-primary-color hover:animate-bounce' target='_blank' rel='noreferrer' href="https://www.linkedin.com/in/jose-pablo-pereira-altamirano-633516258">
                     <i className='bx bxl-linkedin-square' ></i>
                 </a>
 
-                <a className='text-4xl hover:text-primary-color hover:animate-bounce' target='_blank' href="https://www.facebook.com/Pereira2002">
-                    <i className='bx bxl-facebook' ></i>
+                <a className='text-4xl hover:text-primary-color hover:animate-bounce' target='_blank' rel='noreferrer' href="mailto:josepablopereira2002@gmail.com">
+                    <i className='bx bx-envelope' ></i>
                 </a>
             </div>
 
-            <p className='md:order-2'>• Copyright ©2024 | All rights reserved • </p>
-            <p>@pablo_pereira_a</p>
+            <p className='md:order-2'>• Copyright ©2026 | All rights reserved • </p>
+            <p>@josepablopereira</p>
         </footer>
     )
 }

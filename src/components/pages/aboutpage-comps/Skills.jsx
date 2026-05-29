@@ -4,7 +4,7 @@ import { MdSchool } from 'react-icons/md';
 
 const Skills = () => {
   const skills = [
-    { name: 'Inglés A2', icon: <FaLanguage />, description: 'Capacidad para comunicarme en un nivel básico de inglés.' },
+    { name: 'Inglés A2', icon: <FaLanguage />, description: 'Capacidad para comunicarme en un nivel básico/intermedio de inglés, actualmente me encuentro mejorando esta habilidad en el centro cultural costarricense.' },
     { name: 'Control de versiones con Git', icon: <FaCode />, description: 'Experiencia usando Git y GitHub para gestionar proyectos.' },
     { name: 'Trabajo en Equipo', icon: <FaUsers />, description: 'Habilidades para colaborar y trabajar eficientemente en grupo.' },
     { name: 'Comunicación', icon: <FaLightbulb />, description: 'Buenas habilidades interpersonales para intercambiar ideas y resolver problemas.' },
