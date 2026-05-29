@@ -4,6 +4,7 @@ import AboutPage from "./components/pages/AboutPage"
 import HomePage from "./components/pages/HomePage"
 import SocialLinks from "./components/SocialLinks"
 import GeneralFooter from "./components/GeneralFooter"
+import IntroOverlay from "./components/IntroOverlay"
 
 import AllTechsPage from "./components/pages/AllTechsPage"
 
@@ -11,6 +12,7 @@ function App() {
 
   return (
     <>
+      <IntroOverlay />
       <ParticlesBackground />
       <SocialLinks />
       

@@ -28,3 +28,155 @@
     
 
 }
+
+.intro-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background: radial-gradient(circle at 20% 20%, rgba(12, 173, 88, 0.2) 0%, rgba(0, 0, 0, 0.95) 40%),
+                radial-gradient(circle at 80% 80%, rgba(43, 131, 255, 0.2) 0%, rgba(0, 0, 0, 0.98) 55%),
+                #000;
+    animation: introFadeIn 300ms ease-out both;
+}
+
+.intro-overlay--leave {
+    animation: introFadeOut 700ms ease-in forwards;
+}
+
+.intro-overlay__background {
+    position: absolute;
+    inset: -15%;
+    background:
+        linear-gradient(120deg, rgba(32, 230, 120, 0.2), rgba(40, 122, 255, 0.1), rgba(32, 230, 120, 0.2)),
+        repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.03) 0 2px, transparent 2px 6px);
+    filter: blur(28px);
+    animation: introPulse 3.2s ease-in-out infinite;
+}
+
+.intro-overlay__beam {
+    position: absolute;
+    width: 180%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, rgba(102, 255, 143, 0.7), transparent);
+    transform: rotate(-13deg) translateY(-220px);
+    animation: introSweep 2.8s ease-in-out infinite;
+}
+
+.intro-overlay__content {
+    position: relative;
+    text-align: center;
+    padding: 1.2rem;
+}
+
+.intro-overlay__label {
+    letter-spacing: 0.45rem;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 0.9rem;
+    animation: introRise 600ms ease-out both;
+}
+
+.intro-overlay__title {
+    margin: 0;
+    font-size: clamp(2rem, 7vw, 4.4rem);
+    font-weight: 800;
+    color: #f8fff8;
+    text-shadow: 0 0 22px rgba(48, 255, 144, 0.35);
+    animation: introReveal 1200ms cubic-bezier(.2,.7,.1,1) both;
+}
+
+.intro-overlay__subtitle {
+    margin-top: 1rem;
+    font-size: clamp(0.95rem, 2.2vw, 1.25rem);
+    color: rgba(230, 255, 238, 0.9);
+    letter-spacing: 0.08rem;
+    animation: introRise 900ms ease-out both;
+}
+
+@keyframes introFadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes introFadeOut {
+    to {
+        opacity: 0;
+        transform: scale(1.04);
+        visibility: hidden;
+    }
+}
+
+@keyframes introPulse {
+    0%,
+    100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.06);
+    }
+}
+
+@keyframes introSweep {
+    0% {
+        transform: rotate(-13deg) translateY(-240px) translateX(-20%);
+        opacity: 0;
+    }
+    25% {
+        opacity: 0.9;
+    }
+    50% {
+        transform: rotate(-13deg) translateY(20px) translateX(5%);
+        opacity: 1;
+    }
+    75% {
+        opacity: 0.9;
+    }
+    100% {
+        transform: rotate(-13deg) translateY(260px) translateX(30%);
+        opacity: 0;
+    }
+}
+
+@keyframes introReveal {
+    from {
+        opacity: 0;
+        transform: translateY(16px) scale(0.98);
+        letter-spacing: 0.04em;
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        letter-spacing: 0;
+    }
+}
+
+@keyframes introRise {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .intro-overlay,
+    .intro-overlay--leave,
+    .intro-overlay__background,
+    .intro-overlay__beam,
+    .intro-overlay__label,
+    .intro-overlay__title,
+    .intro-overlay__subtitle {
+        animation: none !important;
+    }
+}
