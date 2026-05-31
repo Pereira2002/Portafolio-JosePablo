@@ -14,6 +14,7 @@ const HomePage = () => {
         {image: '/images/certificates/Diplomado.jpeg'},
         {image: '/images/certificates/diploma-bachi.jpg'},
         {image: '/images/certificates/Excel.jpg'},
+        {image: '/images/certificates/ScrumFundamentals.jpg'},
         
         
     ];
