@@ -13,6 +13,15 @@ const Projects = () => {
       link: { label: 'Ver en App Store', href: 'https://apps.apple.com/cr/app/jpa-loyalty-comercios/id6840682150' },
     },
     {
+      name: 'MenúsDigitalesCR',
+      subtitle: 'Menús digitales con QR para restaurantes y cafeterías',
+      period: 'Producto propio',
+      description:
+        'Plataforma SaaS que desarrollé solo: el cliente escanea un QR y ve el menú, y el dueño lo edita desde un panel. API en ASP.NET Core (.NET 10) por capas con EF Core, JWT y SQL Server, panel en React y TypeScript, 73 pruebas automatizadas y despliegue con Docker.',
+      tags: ['.NET 10', 'React', 'TypeScript', 'SQL Server', 'Docker', 'xUnit'],
+      link: { label: 'Ver sitio', href: 'https://menusdigitalescr.com' },
+    },
+    {
       name: 'TaskIcosoft',
       subtitle: 'Gestión de tickets de soporte',
       period: '2024 - 2025',
@@ -38,7 +47,7 @@ const Projects = () => {
           <p className="py-6 text-gray-300">Algunos proyectos que he desarrollado.</p>
         </div>
 
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2">
           {projects.map((p) => (
             <article key={p.name} className="flex flex-col rounded-xl border border-primary-color/20 bg-black/25 p-5 shadow-lg shadow-black/20">
               <h3 className="text-xl font-semibold text-primary-color">{p.name}</h3>
