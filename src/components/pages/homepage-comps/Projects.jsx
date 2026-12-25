@@ -17,8 +17,8 @@ const Projects = () => {
       subtitle: 'Menús digitales con QR para restaurantes y cafeterías',
       period: 'Producto propio',
       description:
-        'Plataforma SaaS que desarrollé solo: el cliente escanea un QR y ve el menú, y el dueño lo edita desde un panel. API en ASP.NET Core (.NET 10) por capas con EF Core, JWT y SQL Server, panel en React y TypeScript, 73 pruebas automatizadas y despliegue con Docker.',
-      tags: ['.NET 10', 'React', 'TypeScript', 'SQL Server', 'Docker', 'xUnit'],
+        'Plataforma SaaS que desarrollé con apoyo de herramientas de IA: el cliente escanea un QR y ve el menú, y el dueño lo edita desde un panel. API en ASP.NET Core con EF Core, JWT y SQL Server, y panel web en React.',
+      tags: ['ASP.NET Core', 'React', 'SQL Server', 'JWT'],
       link: { label: 'Ver sitio', href: 'https://menusdigitalescr.com' },
     },
     {
