@@ -5,7 +5,7 @@ const Projects = () => {
   const projects = [
     {
       name: 'JPA Loyalty',
-      subtitle: 'Programa de lealtad digital para pequeños negocios',
+      subtitle: 'Programa de lealtad digital para negocios pequeños y grandes',
       period: 'Producto propio',
       description:
         'Producto con tarjetas de sellos, puntos, cupones y membresías en Apple Wallet y Google Wallet. Incluye app móvil, panel web y acceso por roles.',
