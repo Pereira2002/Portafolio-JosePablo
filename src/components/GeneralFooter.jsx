@@ -9,7 +9,7 @@ const GeneralFooter = () => {
                     <i className='bx bxl-github' ></i>
                 </a>
 
-                <a className='text-4xl hover:text-primary-color hover:animate-bounce' target='_blank' rel='noreferrer' href="https://www.linkedin.com/in/josé-pablo-pereira-altamirano-633516258 ">
+                <a className='text-4xl hover:text-primary-color hover:animate-bounce' target='_blank' rel='noreferrer' href="https://www.linkedin.com/in/jose-pablo-pereira-altamirano-633516258/">
                     <i className='bx bxl-linkedin-square' ></i>
                 </a>
 

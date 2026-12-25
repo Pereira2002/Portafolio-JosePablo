@@ -1,7 +1,6 @@
 import React from "react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { HiOutlineMail } from "react-icons/hi";
-import { BsFillPersonLinesFill } from "react-icons/bs";
 
 const MobileSocialLinks = () => {
 
@@ -33,17 +32,6 @@ const MobileSocialLinks = () => {
                 </>
             ),
             href: 'mailto:josepablopereira2002@gmail.com'
-        },
-        {
-            id: 4,
-            child: (
-                <>
-                    <BsFillPersonLinesFill size={20} /> Resume 
-                </>
-            ),
-            href: '/Jose_Pablo_Pereira_Altamirano_CV.pdf',
-            style: 'rounded-br-md',
-            download: true
         }
     ]
 

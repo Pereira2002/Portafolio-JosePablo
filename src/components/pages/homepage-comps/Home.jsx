@@ -12,12 +12,12 @@ const Home = () => {
           <div className='flex flex-col justify-center items-center h-[85%] md:h-full order-2 md:order-1 md:items-start'>
             
             <h1 className='text-4xl md:text-6xl font-bold text-white mb-2 mt-3 md:mt-0 md:mb-4'>Yo soy Jose Pablo Pereira</h1>
-            <h2 className='rounded-md bg-primary-color/20 max-w-max px-6 inline text-xl md:text-3xl lg:text-4xl font-semibold text-white'>Full Stack Developer | .NET / C# | React | React Native | Java | Spring Boot</h2>
-            <p className='text-gray-300 py-4 max-x-md text-justify'>Desarrollador Full Stack con experiencia creando aplicaciones web y moviles, integrando APIs REST y bases de datos SQL Server bajo metodologias agiles.</p>
+            <h2 className='rounded-md bg-primary-color/20 max-w-max px-6 inline text-xl md:text-3xl lg:text-4xl font-semibold text-white'>Ingeniero en Sistemas | Desarrollador .NET y QA funcional</h2>
+            <p className='text-gray-300 py-4 max-x-md text-justify'>Desarrollo aplicaciones web y móviles con .NET, React y React Native, y valido su calidad con pruebas funcionales y de API. Experiencia con SQL Server, APIs REST y aplicaciones en producción.</p>
 
             <div className='hidden desktop:flex'>
               <Link to='Sobre mi' smooth duration={500} className='group text-black font-semibold w-fit px-6 py-3 my-2 flex items-center rounded-md bg-gradient-to-t from-green-400 to-primary-color cursor-pointer mx-auto md:mx-0'>
-                A cerca de mi
+                Acerca de mí
                 <span className='group-hover:rotate-90 duration-300'><MdOutlineKeyboardArrowRight size={25} className='ml-1' /></span>
               </Link>
             </div>

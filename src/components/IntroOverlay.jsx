@@ -43,7 +43,7 @@ const IntroOverlay = () => {
       <div className="intro-overlay__content">
         <p className="intro-overlay__label">Portafolio</p>
         <h1 className="intro-overlay__title">Jose Pablo Pereira</h1>
-        <p className="intro-overlay__subtitle">Full Stack Developer</p>
+        <p className="intro-overlay__subtitle">Desarrollador .NET · QA funcional</p>
       </div>
     </div>
   );

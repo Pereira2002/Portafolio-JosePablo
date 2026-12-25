@@ -19,18 +19,22 @@ const Navbar = () => {
         },
         {
             id: 4,
-            link: "Skills"
+            link: "Proyectos"
         },
         {
             id: 5,
-            link: 'Tecnologias'
+            link: "Skills"
         },
         {
             id: 6,
-            link: "Educacion"
+            link: "Tecnologias"
         },
         {
             id: 7,
+            link: "Educacion"
+        },
+        {
+            id: 8,
             link: "Contacto"
         }
     ]
@@ -54,9 +58,9 @@ const Navbar = () => {
     }, [])
 
     return (
-        <header className={`fixed top-0 flex bg-neutral-900/60 justify-between h-20 items-center py-4 px-4 md:px-6 text-white mx-auto lg:px-24 md:py-0 w-full z-30 transition-colors duration-700 ${isScrolled ? 'bg-black/90' : ''}`}>
+        <header className={`fixed top-0 flex bg-neutral-900/60 justify-between h-20 items-center py-4 px-4 md:px-6 text-white mx-auto lg:px-10 xl:px-24 md:py-0 w-full z-30 transition-colors duration-700 ${isScrolled ? 'bg-black/90' : ''}`}>
             <div className='flex flex-row gap-4 items-center'>
-                <h1 className='text-[1.1rem] lg:text-[1.3rem] hover:text-primary-color hover:scale-125 duration-500'>
+                <h1 className='whitespace-nowrap text-[1.1rem] lg:text-[1.3rem] hover:text-primary-color hover:scale-125 duration-500'>
                     <i className='bx bx-code-curly mr-2 text-base'></i>
                     Jose Pablo Pereira
                 </h1>
@@ -64,7 +68,7 @@ const Navbar = () => {
 
             <ul className='hidden lg:flex'>
                 {links.map(({ id, link }) => (
-                    <li key={id} className='cursor-pointer hover:scale-105 rounded-lg hover:bg-primary-color p-4 duration-200 hover:text-black text-[1.1rem] lg:text-[1.3rem]'>
+                    <li key={id} className='cursor-pointer hover:scale-105 rounded-lg hover:bg-primary-color px-3 py-4 whitespace-nowrap duration-200 hover:text-black text-[1.1rem] xl:text-[1.3rem]'>
                         <Link to={link} smooth duration={500}>{link}</Link>
                     </li>
                 ))}

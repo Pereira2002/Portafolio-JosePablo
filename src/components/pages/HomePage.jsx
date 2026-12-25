@@ -3,6 +3,7 @@ import Navbar from "./homepage-comps/Navbar"
 import Home from "./homepage-comps/Home"
 import About from "./homepage-comps/About"
 import Experience from './homepage-comps/Experience'
+import Projects from './homepage-comps/Projects'
 import Techs from "./homepage-comps/Techs"
 import Contact from "./homepage-comps/Contact"
 import Skills from "./aboutpage-comps/Skills"
@@ -30,6 +31,7 @@ const HomePage = () => {
             <Home />
             <About />
             <Experience />
+            <Projects />
             <Skills />
             <Techs />
             <CertificateSlider certificates={certificates} />

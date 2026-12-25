@@ -1,7 +1,6 @@
 import React from "react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { HiOutlineMail } from "react-icons/hi";
-import { BsFillPersonLinesFill } from "react-icons/bs";
 
 const SocialLinks = () => {
 
@@ -13,7 +12,7 @@ const SocialLinks = () => {
                 LinkedIn <FaLinkedin size={30} />
                 </>
             ),
-            href: 'https://www.linkedin.com/in/josé-pablo-pereira-altamirano-633516258/',
+            href: 'https://www.linkedin.com/in/jose-pablo-pereira-altamirano-633516258/',
             style: 'rounded-tr-md'
         },
         {
@@ -33,18 +32,8 @@ const SocialLinks = () => {
                 Email <HiOutlineMail size={30} />
                 </>
             ),
-            href: 'mailto:josepablopereira2002@gmail.com'
-        },
-        {
-            id: 4,
-            child: (
-                <>
-                Resume <BsFillPersonLinesFill size={30} />
-                </>
-            ),
-            href: '/Jose_Pablo_Pereira_Altamirano_CV.pdf',
-            style: 'rounded-br-md',
-            download: true
+            href: 'mailto:josepablopereira2002@gmail.com',
+            style: 'rounded-br-md'
         }
     ]
 

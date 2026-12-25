@@ -5,36 +5,37 @@ const Experience = () => {
   const experiences = [
     {
       company: 'Icosoft',
-      role: 'Full Stack Developer',
-      period: 'May 2025 - Actualidad',
+      role: 'Desarrollador de software y Especialista de Soporte (N1 y N2)',
+      period: 'May 2025 - Oct 2026',
       location: 'Costa Rica',
       highlights: [
-        'Desarrollo de modulos web y moviles con C# / .NET, React, y React Native.',
-        'Implementacion de endpoints REST e integraciones con sistemas internos y externos.',
-        'Gestion de SQL Server con consultas, y validacion de datos.',
-        'Revision de codigo, deteccion de bugs y mejoras de integracion en equipo.',
+        'Desarrollo y mantenimiento de LOGRA360 y Aracazú con .NET Core, JavaScript y React Native, en equipo Scrum con Git.',
+        'Pruebas funcionales, de regresión y de API con Postman para verificar correcciones y validar entregas.',
+        'Reproducción y documentación de defectos con evidencia para el equipo de desarrollo.',
+        'Consultas y correcciones en SQL Server para validar y reparar datos.',
+        'Soporte N1 y N2 a clientes del sistema POS LOGRA: diagnóstico, seguimiento y escalamiento de incidencias.',
       ],
     },
     {
       company: 'Icosoft',
-      role: 'Full Stack Developer (Practica Supervisada)',
+      role: 'Desarrollador Full Stack (Práctica supervisada)',
       period: 'Feb 2025 - May 2025',
       location: 'Costa Rica',
       highlights: [
-        'Apoyo en desarrollo de features siguiendo lineamientos tecnicos del equipo senior.',
-        'Pruebas funcionales y documentacion de requerimientos para nuevos modulos.',
-        'Participacion en seguimiento de avances junto al equipo de QA y desarrollo.',
+        'Apoyo en desarrollo de funcionalidades siguiendo los lineamientos técnicos del equipo senior.',
+        'Pruebas funcionales y documentación de requerimientos para nuevos módulos.',
+        'Seguimiento de avances junto al equipo de QA y desarrollo.',
       ],
     },
     {
       company: 'VehixControl | Proyecto Universitario',
-      role: 'Full Stack Developer',
-      period: 'Jun 2023 - Juli 2024',
+      role: 'Desarrollador Full Stack',
+      period: 'Jun 2023 - Jul 2024',
       location: 'Costa Rica',
       highlights: [
-        'Desarrollo end-to-end de aplicacion web para logistica, inventario y mantenimiento vehicular.',
-        'Levantamiento de requerimientos, modelado de datos y diseno de la solucion.',
-        'Implementacion de modulos CRUD con SQL Server y soporte funcional a usuarios.',
+        'Desarrollo de punta a punta de una aplicación web para logística, inventario y mantenimiento vehicular con React y Spring Boot.',
+        'Levantamiento de requerimientos, modelado de datos y diseño de la solución.',
+        'Implementación de módulos CRUD con SQL Server y soporte funcional a usuarios.',
       ],
     },
   ];
@@ -44,7 +45,7 @@ const Experience = () => {
       <div className="max-w-screen-lg mx-auto px-4">
         <div className="pb-8">
           <h2 className="text-4xl sm:text-5xl font-bold inline border-b-4 border-primary-color/40">Experiencia</h2>
-          <p className="py-6 text-gray-300">Recorrido profesional en desarrollo de software y analisis de sistemas.</p>
+          <p className="py-6 text-gray-300">Recorrido profesional en desarrollo de software, QA funcional y soporte de aplicaciones.</p>
         </div>
 
         <div className="space-y-6">
@@ -70,7 +71,7 @@ const Experience = () => {
       </div>
 
       <ScrollLink
-        to="Skills"
+        to="Proyectos"
         smooth
         duration={500}
         className="absolute bottom-2 left-1/2 -translate-x-1/2 cursor-pointer hover:text-primary-color"

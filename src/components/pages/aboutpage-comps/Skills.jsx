@@ -1,15 +1,18 @@
 import React from 'react';
-import { FaCode, FaLanguage, FaUsers, FaLightbulb, FaTasks } from 'react-icons/fa';
+import { FaCode, FaLanguage, FaUsers, FaLightbulb, FaTasks, FaBug, FaDatabase, FaHeadset } from 'react-icons/fa';
 import { MdSchool } from 'react-icons/md';
 
 const Skills = () => {
   const skills = [
-    { name: 'Inglés A2', icon: <FaLanguage />, description: 'Capacidad para comunicarme en un nivel básico/intermedio de inglés, actualmente me encuentro mejorando esta habilidad en el centro cultural costarricense.' },
-    { name: 'Control de versiones con Git', icon: <FaCode />, description: 'Experiencia usando Git y GitHub para gestionar proyectos.' },
-    { name: 'Trabajo en Equipo', icon: <FaUsers />, description: 'Habilidades para colaborar y trabajar eficientemente en grupo.' },
-    { name: 'Comunicación', icon: <FaLightbulb />, description: 'Buenas habilidades interpersonales para intercambiar ideas y resolver problemas.' },
+    { name: 'Desarrollo .NET y React', icon: <FaCode />, description: 'Desarrollo de módulos web y móviles con C#, .NET Core, React y React Native, consumiendo y creando APIs REST.' },
+    { name: 'QA funcional y de APIs', icon: <FaBug />, description: 'Pruebas funcionales, de regresión y de API con Postman; reproducción y documentación de defectos con evidencia.' },
+    { name: 'SQL Server', icon: <FaDatabase />, description: 'Consultas, procedimientos y correcciones de datos para validar información y diagnosticar incidencias.' },
+    { name: 'Soporte de aplicaciones', icon: <FaHeadset />, description: 'Soporte N1/N2 a clientes de un sistema POS: diagnóstico, seguimiento y escalamiento hasta el cierre.' },
+    { name: 'Git y Scrum', icon: <FaTasks />, description: 'Trabajo en equipo con Git y GitHub y participación en ceremonias Scrum.' },
+    { name: 'Comunicación y trabajo en equipo', icon: <FaUsers />, description: 'Coordinación entre usuarios, QA y desarrollo para resolver problemas.' },
     { name: 'Fácil aprendizaje', icon: <MdSchool />, description: 'Capacidad para aprender rápidamente nuevas tecnologías y herramientas.' },
-    { name: 'Metodologías Ágiles y SCRUM', icon: <FaTasks />, description: 'Conocimiento básico en el uso de metodologías ágiles para proyectos.' },
+    { name: 'Inglés A2', icon: <FaLanguage />, description: 'Lectura técnica de documentación; actualmente mejorando el nivel en el Centro Cultural Costarricense.' },
+    { name: 'Orientación al usuario', icon: <FaLightbulb />, description: 'Entiendo cómo el usuario final vive el sistema y lo aplico al desarrollar y probar.' },
   ];
 
   return (

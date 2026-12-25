@@ -40,6 +40,12 @@ const Techs = () => {
       style: "shadow-cyan-400",
     },
     {
+      id: 13,
+      src: react,
+      title: "React Native",
+      style: "shadow-cyan-400",
+    },
+    {
       id: 5,
       src: springboot,
       title: "SpringBoot",
@@ -78,7 +84,7 @@ const Techs = () => {
     {
       id: 11,
       src:sql,
-      title: "Transact SQL",
+      title: "SQL Server / T-SQL",
       style: "shadow-blue-400",
     },
     {
@@ -99,7 +105,7 @@ const Techs = () => {
           <h2 className="text-4xl font-bold inline pb-1 border-b-4 border-primary-color/40 sm:text-5xl">
            Herramientas
           </h2>
-          <p className="py-6">Estas son algunos lenguajes de programación y herramientas con las que he trabajado</p>
+          <p className="py-6">Estos son algunos lenguajes de programación y herramientas con los que he trabajado</p>
         </div>
 
         <div className="w-full grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-6 gap-8 text-center py-8 sm:px-0">
@@ -116,7 +122,7 @@ const Techs = () => {
       </div>
 
       <ScrollLink
-        to="Education"
+        to="Educacion"
         smooth
         duration={500}
         className="absolute bottom-2 -left-full md:left-1/2 md:-translate-x-1/2 cursor-pointer hover:text-primary-color"
